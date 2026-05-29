@@ -1,0 +1,75 @@
+trigger:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  buildConfiguration: 'Release'
+  projectName: 'api-catalog-service'       # change per service
+  acrLoginServer: 'nagpcontainer.azurecr.io'
+  acrRepository: 'api-catalog-service'     # ACR repo name inside your registry
+  acrServiceConnection: 'my-acr-connection' # name of your ADO service connection
+  imageTag: '$(Build.BuildId)'              # unique tag per build (can add latest tag later)
+stages:
+
+# ---------- Build, Test & Push ----------
+- stage: BuildAndPush
+  displayName: 'Build, Test and Push Docker Image'
+  jobs:
+  - job: Build
+    displayName: 'Build, Test, and Push'
+    steps:
+    # 1️⃣ Checkout code
+    - checkout: self
+
+    # 2️⃣ Install .NET 8 SDK
+    - task: UseDotNet@2
+      displayName: 'Setup .NET SDK 8.x'
+      inputs:
+        packageType: 'sdk'
+        version: '8.0.x'
+    # 3️⃣ Create nuget.config with credentials
+    - script: |
+        cat > $(Build.SourcesDirectory)/nuget.config << 'EOF'
+        <?xml version="1.0" encoding="utf-8"?>
+        <configuration>
+          <packageSources>
+            <clear />
+            <add key="nagpfeeds" value="https://pkgs.dev.azure.com/sashuklak/_packaging/nagp-feeds/nuget/v3/index.json" />
+            <add key="nuget.org" value="https://api.nuget.org/v3/index.json" />
+          </packageSources>
+          <packageSourceCredentials>
+            <nagpfeeds>
+              <add key="Username" value="az" />
+              <add key="ClearTextPassword" value="$(NUGETPAT)" />
+            </nagpfeeds>
+          </packageSourceCredentials>
+        </configuration>
+        EOF
+      displayName: 'Create nuget.config'
+    # 3️⃣ Restore dependencies
+    - script: dotnet restore
+      displayName: 'Restore dependencies'
+
+    # 4️⃣ Build project
+    - script: dotnet build --configuration $(buildConfiguration) --no-restore
+      displayName: 'Build project'
+
+    # 5️⃣ Run unit tests
+    - script: dotnet test --configuration $(buildConfiguration) --no-build --logger trx
+      displayName: 'Run unit tests'
+
+    # 6️⃣ Build Docker image
+    - task: Docker@2
+      displayName: 'Build and Push Docker image to ACR'
+      inputs:
+        containerRegistry: $(acrServiceConnection)
+        repository: $(acrRepository)
+        command: 'buildAndPush'
+        Dockerfile: 'docker'
+        tags: |
+          $(imageTag)
+          latest

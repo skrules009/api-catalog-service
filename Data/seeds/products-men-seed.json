@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Classic Cotton T-Shirt",
+    "description": "Soft breathable cotton t-shirt for daily wear.",
+    "price": 19.99,
+    "category": "Mens",
+    "sku": "MEN-001",
+    "imageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80",
+    "stock": 120,
+    "status": "Active"
+  },
+  {
+    "name": "Slim Fit Jeans",
+    "description": "Modern slim fit stretch denim jeans.",
+    "price": 49.99,
+    "category": "Mens",
+    "sku": "MEN-002",
+    "imageUrl": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500&q=80",
+    "stock": 90,
+    "status": "Active"
+  },
+  {
+    "name": "Casual Hoodie",
+    "description": "Comfortable hoodie for casual outings.",
+    "price": 39.99,
+    "category": "Mens",
+    "sku": "MEN-003",
+    "imageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80",
+    "stock": 70,
+    "status": "Active"
+  },
+  {
+    "name": "Formal Shirt",
+    "description": "Premium office wear formal shirt.",
+    "price": 29.99,
+    "category": "Mens",
+    "sku": "MEN-004",
+    "imageUrl": "https://images.unsplash.com/photo-1520975916090-3105956dac38?w=500&q=80",
+    "stock": 85,
+    "status": "Active"
+  },
+  {
+    "name": "Running Shoes",
+    "description": "Lightweight sports running shoes.",
+    "price": 59.99,
+    "category": "Mens",
+    "sku": "MEN-005",
+    "imageUrl": "https://images.unsplash.com/photo-1528701800489-20be3c1fdf3b?w=500&q=80",
+    "stock": 60,
+    "status": "Active"
+  },
+  {
+    "name": "Leather Wallet",
+    "description": "Durable leather wallet with compartments.",
+    "price": 24.99,
+    "category": "Mens",
+    "sku": "MEN-006",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=500&q=80",
+    "stock": 150,
+    "status": "Active"
+  },
+  {
+    "name": "Denim Jacket",
+    "description": "Stylish blue denim jacket.",
+    "price": 69.99,
+    "category": "Mens",
+    "sku": "MEN-007",
+    "imageUrl": "https://images.unsplash.com/photo-1544025162-d76694265947?w=500&q=80",
+    "stock": 55,
+    "status": "Active"
+  },
+  {
+    "name": "Sports Watch",
+    "description": "Digital sports watch with timer.",
+    "price": 54.99,
+    "category": "Mens",
+    "sku": "MEN-008",
+    "imageUrl": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=500&q=80",
+    "stock": 40,
+    "status": "Active"
+  },
+  {
+    "name": "Casual Sneakers",
+    "description": "Trendy sneakers for everyday use.",
+    "price": 45.99,
+    "category": "Mens",
+    "sku": "MEN-009",
+    "imageUrl": "https://images.unsplash.com/photo-1519741497674-611481863552?w=500&q=80",
+    "stock": 75,
+    "status": "Active"
+  },
+  {
+    "name": "Formal Blazer",
+    "description": "Elegant blazer for formal events.",
+    "price": 99.99,
+    "category": "Mens",
+    "sku": "MEN-010",
+    "imageUrl": "https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=500&q=80",
+    "stock": 30,
+    "status": "Active"
+  },
+  {
+    "name": "Floral Summer Dress",
+    "description": "Lightweight floral dress for summer outings.",
+    "price": 34.99,
+    "category": "Womens",
+    "sku": "WOMEN-001",
+    "imageUrl": "https://images.unsplash.com/photo-1520962917960-3a22b8c3a6a1?w=500&q=80",
+    "stock": 80,
+    "status": "Active"
+  },
+  {
+    "name": "Casual Kurti",
+    "description": "Comfortable cotton kurti for daily wear.",
+    "price": 22.99,
+    "category": "Womens",
+    "sku": "WOMEN-002",
+    "imageUrl": "https://images.unsplash.com/photo-1618354691411-4c5b0a57f9f2?w=500&q=80",
+    "stock": 100,
+    "status": "Active"
+  },
+  {
+    "name": "Denim Jeans Women",
+    "description": "Slim fit stretch jeans for women.",
+    "price": 44.99,
+    "category": "Womens",
+    "sku": "WOMEN-003",
+    "imageUrl": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500&q=80",
+    "stock": 70,
+    "status": "Active"
+  },
+  {
+    "name": "Women Handbag",
+    "description": "Stylish leather handbag.",
+    "price": 49.99,
+    "category": "Womens",
+    "sku": "WOMEN-004",
+    "imageUrl": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500&q=80",
+    "stock": 60,
+    "status": "Active"
+  },
+  {
+    "name": "Heels Sandals",
+    "description": "Elegant high heel sandals.",
+    "price": 39.99,
+    "category": "Womens",
+    "sku": "WOMEN-005",
+    "imageUrl": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500&q=80",
+    "stock": 50,
+    "status": "Active"
+  },
+  {
+    "name": "Kids Cartoon T-Shirt",
+    "description": "Cute cartoon printed t-shirt for kids.",
+    "price": 14.99,
+    "category": "Kids",
+    "sku": "KIDS-001",
+    "imageUrl": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=500&q=80",
+    "stock": 120,
+    "status": "Active"
+  },
+  {
+    "name": "Kids Denim Shorts",
+    "description": "Comfortable denim shorts for kids.",
+    "price": 18.99,
+    "category": "Kids",
+    "sku": "KIDS-002",
+    "imageUrl": "https://images.unsplash.com/photo-1521335629791-ce4aec67dd53?w=500&q=80",
+    "stock": 90,
+    "status": "Active"
+  },
+  {
+    "name": "Kids Party Dress",
+    "description": "Stylish party dress for girls.",
+    "price": 29.99,
+    "category": "Kids",
+    "sku": "KIDS-003",
+    "imageUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=500&q=80",
+    "stock": 60,
+    "status": "Active"
+  },
+  {
+    "name": "Kids Sneakers",
+    "description": "Comfortable sneakers for active kids.",
+    "price": 24.99,
+    "category": "Kids",
+    "sku": "KIDS-004",
+    "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?w=500&q=80",
+    "stock": 80,
+    "status": "Active"
+  },
+  {
+    "name": "Kids Hoodie",
+    "description": "Warm hoodie for kids.",
+    "price": 21.99,
+    "category": "Kids",
+    "sku": "KIDS-005",
+    "imageUrl": "https://images.unsplash.com/photo-1520975916090-3105956dac38?w=500&q=80",
+    "stock": 70,
+    "status": "Active"
+  }
+]
